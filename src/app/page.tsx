@@ -26,7 +26,7 @@ export default function Home() {
             </h2>
             <div className="text-left space-y-2 text-gray-600 dark:text-gray-300">
               <p>1. MetaMask 지갑을 설치하고 연결하세요</p>
-              <p>2. "지갑 연결" 버튼을 클릭하여 MetaMask와 연결하세요</p>
+              <p>2. &ldquo;지갑 연결&rdquo; 버튼을 클릭하여 MetaMask와 연결하세요</p>
               <p>3. 카운터 값을 증가, 감소, 리셋할 수 있습니다</p>
               <p>4. 모든 변경사항은 블록체인에 기록됩니다</p>
             </div>
