@@ -26,6 +26,13 @@ export class CounterContractService {
     }
 
     this.provider = new ethers.BrowserProvider(window.ethereum)
+    const network = await this.provider.getNetwork()
+
+    // 네트워크 확인 (Sepolia 테스트넷 예시: chainId 11155111)
+    if (network.chainId !== 11155111n) {
+      throw new Error(`잘못된 네트워크입니다. Sepolia 테스트넷으로 전환해주세요. (현재: ${network.name})`)
+    }
+
     this.signer = await this.provider.getSigner()
     this.contract = new ethers.Contract(
       contractAddress,
